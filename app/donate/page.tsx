@@ -44,9 +44,10 @@ export default function DonatePage() {
               <div className="eyebrow">Support Captain 97</div>
               <h2 id="donation-heading">Every contribution keeps local radio moving.</h2>
               <p>
-                Make a one-time contribution to support Captain 97.1&apos;s community radio
-                programming and operating costs. Choose an amount below, then finish on
-                Stripe&apos;s secure checkout.
+                Your gift keeps Captain 97.1 on the air and helps us reach more listeners in
+                James City and Havelock. We’ve filed an FCC application to simulcast on
+                89.7 FM. Listener support helps fund the new tower and broadcast equipment.
+                Choose a one-time or monthly gift below.
               </p>
               <DonationCheckout />
             </div>
