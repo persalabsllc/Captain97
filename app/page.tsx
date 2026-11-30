@@ -30,7 +30,7 @@ export default function HomePage() {
         >
           <div className="tower-copy">
             <div className="eyebrow eyebrow-light"><span className="eyebrow-line" />James City · Havelock</div>
-            <h2 id="tower-campaign-title">Help bring Dock Rock to <em>89.7 FM.</em></h2>
+            <h2 id="tower-campaign-title">Help bring Dock&nbsp;Rock to <em>89.7 FM.</em></h2>
             <p>We’ve applied to the FCC to carry Captain 97.1 farther down the coast. Your gift helps us build the new tower and buy the broadcast equipment.</p>
             <span id="tower-donate" className="btn btn-primary"><Icon name="heart" size={17} />Donate to the tower project</span>
           </div>
