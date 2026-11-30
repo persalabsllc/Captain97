@@ -488,6 +488,98 @@ p {
   display: none;
 }
 
+/* Homepage tower fundraiser */
+.tower-campaign {
+  padding-block: clamp(12px, 1.6vw, 24px);
+  background: var(--cream);
+}
+
+.tower-banner {
+  position: relative;
+  isolation: isolate;
+  display: block;
+  overflow: hidden;
+  border-radius: var(--radius-md);
+  background: #0e1833;
+  color: var(--cream);
+}
+
+.tower-banner::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0 0 0 auto;
+  width: 49%;
+  content: "";
+  background: url('/89-7-tower.webp') 65% 53% / cover no-repeat;
+  mask-image: linear-gradient(to right, transparent, black 23%);
+}
+
+.tower-copy {
+  width: 58%;
+  padding: clamp(24px, 2.5vw, 36px) clamp(22px, 3.3vw, 48px);
+}
+
+.tower-copy .eyebrow {
+  margin-bottom: 10px;
+}
+
+.tower-copy h2 {
+  margin: 0;
+  font: 700 clamp(32px, 3.3vw, 49px)/1.03 var(--serif);
+  letter-spacing: -0.045em;
+  text-wrap: balance;
+}
+
+.tower-copy em {
+  color: var(--yellow);
+  white-space: nowrap;
+}
+
+.tower-copy p {
+  max-width: 54ch;
+  margin: 12px 0 17px;
+  color: #e2ecec;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.tower-copy .btn {
+  min-height: 44px;
+}
+
+.tower-banner:hover .btn,
+.tower-banner:focus-visible .btn {
+  background: var(--yellow-soft);
+}
+
+.tower-banner:focus-visible {
+  outline-color: var(--teal);
+}
+
+@media (max-width: 680px) {
+  .tower-banner::before {
+    width: 45%;
+    height: clamp(145px, 32vw, 200px);
+    background-position: 68% center;
+    mask-image: linear-gradient(to right, transparent, black 28%), linear-gradient(to top, transparent, black 26%);
+    mask-composite: intersect;
+  }
+
+  .tower-copy {
+    width: 100%;
+    padding: 22px;
+  }
+
+  .tower-copy h2 {
+    width: 64%;
+  }
+
+  .tower-copy p {
+    padding-top: 4px;
+    text-shadow: 0 1px 4px var(--navy-deep);
+  }
+}
+
 /* Homepage hero */
 .hero {
   position: relative;

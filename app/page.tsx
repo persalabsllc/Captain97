@@ -22,6 +22,21 @@ const stationFeatures = [
 export default function HomePage() {
   return (
     <main id="main-content">
+      <section className="tower-campaign" aria-labelledby="tower-campaign-title">
+        <Link
+          href="/donate"
+          className="container tower-banner"
+          aria-labelledby="tower-donate tower-campaign-title"
+        >
+          <div className="tower-copy">
+            <div className="eyebrow eyebrow-light"><span className="eyebrow-line" />James City · Havelock</div>
+            <h2 id="tower-campaign-title">Help bring Dock Rock to <em>89.7 FM.</em></h2>
+            <p>We’ve applied to the FCC to carry Captain 97.1 farther down the coast. Your gift helps us build the new tower and buy the broadcast equipment.</p>
+            <span id="tower-donate" className="btn btn-primary"><Icon name="heart" size={17} />Donate to the tower project</span>
+          </div>
+        </Link>
+      </section>
+
       <section className="hero hero-premium">
         <div className="hero-orbit hero-orbit-one" aria-hidden="true" />
         <div className="hero-orbit hero-orbit-two" aria-hidden="true" />
